@@ -1,7 +1,7 @@
-Welcome to the A2TechTraining wiki!
+# Welcome to the A2TechTraining wiki!
 
 
-Day1 
+Day 1 
 * Agenda : 
 * Introduction on Programme
 * Current Market Situation 
@@ -13,6 +13,7 @@ Day1
 * Naming Convetions Files, variables , Projects 
 * Proper comming message 
 * comments in code if required
+
 
 Day-2 
 * Software Required for Training
@@ -92,8 +93,8 @@ Day -11 Framework
 
 
 Day-12 -Python 
-* 1. basic commands Python
-* 1. Case study with Python
+*  Basic commands Python
+*  Case study with Python
 
 
 Day- 13
