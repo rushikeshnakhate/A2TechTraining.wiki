@@ -26,12 +26,12 @@ Module -3
 * Unix 
 * Unix commands Basic 
 * Unix Shell Scripting 
-* Case study with Unix and Shell Scripting
+* LIVE Project( Unix and Shell Scripting)
 
 Module -4
 * C/C++ 
 * ops concept 
-* Case study with C++ 
+* LIVE Project(C++ )
 
 Module -5
 * DML commands - select , isert , delete , update 
@@ -48,15 +48,15 @@ Module -5   Web Based technology -HTML and BootStrap
 * Template Design 
 
 Module - 6 
-*  Basic commands Python
-*  Case study with Python
+* Basics of Python 
+* LIVE Project( Python)
 
 Module -7
 * Production Release 
 * Production Support 
-* Continuos Integration CI/CD
+* Continues Integration CI/CD
 * Auto Deployment 
-
+* LIVE Project( CI/CD and auto deployment )
 
 Module - 8
 Manual and auto Testing 
