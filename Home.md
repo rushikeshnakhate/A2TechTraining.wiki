@@ -1,4 +1,4 @@
-# Welcome to the A2TechTraining wiki!
+# Welcome to the GrepX wiki!
 
 
 Module -1 
