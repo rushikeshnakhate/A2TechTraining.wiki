@@ -56,3 +56,10 @@ Module -7
 * Production Support 
 * Continuos Integration CI/CD
 * Auto Deployment 
+
+
+Module - 8
+Manual and auto Testing 
+
+Module - 9
+Communication Skills
